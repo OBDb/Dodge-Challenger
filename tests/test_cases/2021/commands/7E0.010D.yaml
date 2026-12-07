@@ -9,5 +9,5 @@ test_cases:
     7E803410D21
     7E803410D23
 - expected_values:
-    VSS: 152
-  response: 7E803410D98
+    VSS: 155
+  response: 7E803410D9B
