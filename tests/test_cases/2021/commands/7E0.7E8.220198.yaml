@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220198
+test_cases:
+- expected_values:
+    CHALLENGER_ECM_0198: 16
+  response: '7E8056201980010'
+- expected_values:
+    CHALLENGER_ECM_0198: 18
+  response: '7E8056201980012'
+- expected_values:
+    CHALLENGER_ECM_0198: 8194
+  response: '7E8056201982002'
+- expected_values:
+    CHALLENGER_ECM_0198: 8210
+  response: '7E8056201982012'
