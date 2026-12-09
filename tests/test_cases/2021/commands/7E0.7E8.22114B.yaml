@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114B
+test_cases:
+- expected_values:
+    CHALLENGER_ACCEL_PEDAL_POS: 8.62745
+  response: 7E80462114B16
+- expected_values:
+    CHALLENGER_ACCEL_PEDAL_POS: 59.60784
+  response: 7E80462114B98
