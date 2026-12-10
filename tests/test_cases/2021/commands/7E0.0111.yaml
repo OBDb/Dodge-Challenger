@@ -33,3 +33,8 @@ test_cases:
 - expected_values:
     TP: 86.66667
   response: 7E8034111DD
+- expected_values:
+    TP: 11.76471
+  response: |-
+    7E82400000000000000
+    7E80341111E
