@@ -4,5 +4,5 @@ test_cases:
     CHALLENGER_ECT: 31
   response: 7E80462011D5F
 - expected_values:
-    CHALLENGER_ECT: 92
-  response: 7E80462011D9C
+    CHALLENGER_ECT: 104
+  response: 7E80462011DA8
