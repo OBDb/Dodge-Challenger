@@ -12,6 +12,11 @@ test_cases:
     VSS: 155
   response: 7E803410D9B
 - expected_values:
+    VSS: 12
+  response: |-
+    7E82400000000000000
+    7E803410D0C
+- expected_values:
     VSS: 72
   response: |-
     7E82400000000000000
