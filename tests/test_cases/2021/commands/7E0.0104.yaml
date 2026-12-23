@@ -38,3 +38,8 @@ test_cases:
   response: |-
     7E82400000000000000
     7E803410436
+- expected_values:
+    LOAD_PCT: 61.96078
+  response: |-
+    7E82400000000000000
+    7E80341049E
