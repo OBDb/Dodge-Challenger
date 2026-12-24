@@ -37,3 +37,8 @@ test_cases:
   response: |-
     7E82400000000000000
     7E803410571
+- expected_values:
+    ECT: 95
+  response: |-
+    7E82400000000000000
+    7E803410587
