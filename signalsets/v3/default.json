@@ -120,7 +120,7 @@
   "signals": [
     {"id": "CHALLENGER_KNOCK_SENS_2", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Knock sensor 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "01AE"}, "freq": 1, "filter": { "to": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "01AE"}, "freq": 1, "filter": { "to": 2018 },
   "signals": [
     {"id": "CHALLENGER_SHORT_TERM_KNOCK", "path": "Engine", "fmt": { "len": 16, "max": 32767.5, "div": 2, "unit": "degrees" }, "name": "Short term knock retard"}
   ]},
@@ -188,7 +188,7 @@
   "signals": [
     {"id": "CHALLENGER_AC_HIGH_SIDE_P", "path": "Engine", "fmt": { "len": 8, "max": 3570, "mul": 14, "unit": "kilopascal" }, "name": "Air conditioning high side pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03BC"}, "freq": 30, "filter": { "to": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03BC"}, "freq": 30, "filter": { "to": 2018 },
   "signals": [
     {"id": "CHALLENGER_ODO_03BC", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
@@ -260,7 +260,7 @@
   "signals": [
     {"id": "CHALLENGER_CMD_POWER", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Commanded power"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2007"}, "freq": 3600, "filter": { "to": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 3600, "filter": { "to": 2018 },
   "signals": [
     {"id": "CHALLENGER_ODO_LAST_OVERSPEED", "path": "Movement", "fmt": { "len": 24, "max": 1677721.5, "div": 10, "unit": "kilometers" }, "name": "Odometer at last excess speed event"}
   ]},
